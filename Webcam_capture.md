@@ -1,6 +1,6 @@
 Welcome to the webcam_capture wiki!
 
-## How to build and execute this application in Ubuntu
+### How to build and execute this application in Ubuntu
 
 These following steps explain how to easily build and execute through a terminal this program which captures images using webcam and allows the user to play with OpenCV libraries:
 
