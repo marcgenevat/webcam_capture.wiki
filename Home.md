@@ -6,13 +6,11 @@ Step 1: $ git clone https://github.com/my_github_name/webcam_capture.git
 
 Step 2: $ cd webcam_capture
 
-Step 3: $ mkdir build
+Step 3: $ mkdir build && cd build
 
-Step 4: $ cd build
+Step 4: $ make
 
-Step 5: $ make
-
-Step 6: $ ./webcam_capture
+Step 5: $ ./webcam_capture
 
 Enjoy!
 
